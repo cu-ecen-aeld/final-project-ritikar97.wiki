@@ -1,13 +1,12 @@
 # Overview
 
-The project aims to create a system that allows for remote measurement of environmental data using open-source technologies such as the [BlueZ][url-bluez] Bluetooth stack and the [D-Bus][url-dbus] message bus system. The system will consist of two Raspberry Pis, with one acting as the BlueZ client and the other as the subscriber to an MQTT broker. The BlueZ client Raspberry Pi will use D-Bus calls to read push button values from a Silicon Labs [Thunderboard][url-si-tb-bg22] and publish this data to an MQTT broker running on a PC. The subscriber Raspberry Pi will subscribe to the MQTT broker and use GPIO to trigger a measurement from a [BME280][url-bme280] sensor once a push button signal is received. 
+The project aims to create a system that allows for remote measurement of environmental data using open-source technologies such as the [BlueZ][url-bluez] Bluetooth stack and the [D-Bus][url-dbus] message bus system. The system will consist of two Raspberry Pis, with one acting as the BlueZ client and the other as the subscriber to an MQTT broker. The BlueZ client Raspberry Pi will use D-Bus calls to read push button values from a Silicon Labs [Thunderboard][url-si-tb-bg22] and publish this data to an MQTT broker running on a PC. The subscriber Raspberry Pi will subscribe to the MQTT broker and trigger a measurement from a [BME280][url-bme280] sensor once a push button signal is received. 
 
 ## Goals
 
 * Deploying the BlueZ stack on a hardware platform such as Raspberry Pi using Buildroot.
 * Setting up an MQTT broker on the host machine and configuring it to receive messages from RPi1 and forward them to RPi2.
-* Developing an I2C driver for measuring data from BME280 sensor.
-* Writing application code to trigger measurement using GPIO pins. 
+* Developing an I2C driver for measuring data from BME280 sensor. 
 
 ## Motivation
 
