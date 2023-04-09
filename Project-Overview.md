@@ -47,7 +47,7 @@ N/A
 
 # Source Code Organization
 
-* Buildroot Repository will be hosted [here][https://github.com/ritikar97/final-project-buildroot.git).
+* Buildroot Repository will be hosted [here](https://github.com/ritikar97/final-project-buildroot.git).
 * Application code Bluetooth will be hosted in a repository [here](https://github.com/cu-ecen-aeld/final-project-hgajapathy.git).  
 * Application code for BME280 driver will be hosted in a repository [here](https://github.com/cu-ecen-aeld/final-project-ritikar97.git).
 
