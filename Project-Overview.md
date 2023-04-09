@@ -28,8 +28,8 @@ The project requires the use of two Raspberry Pi boards and a Thunderboard (EFR3
 
 # Open Source Projects Used
 
-* [BlueZ][url-bluez)
-* [MQTT (Paho Library)][url-paho)
+* [BlueZ][url-bluez]
+* [MQTT (Paho Library)][url-paho]
 
 # Previously Discussed Content
 
