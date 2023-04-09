@@ -57,11 +57,11 @@ This project is being done in a group of 2.
 
 ## Team project members:
 
-* Harinarayanan Gajapathy <[haga9942@colorado.edu][haga9942@colorado.edu)>  
+* Harinarayanan Gajapathy <[haga9942@colorado.edu](haga9942@colorado.edu)>  
   * BlueZ stack configuration and integration into buildroot
   * Reading characteristic data from server (Thunderbaord) and publishing to MQTT Broker (PC).
 
-* Ritika Ramchandani <[rira3427@colorado.edu][rira3427@colorado.edu)>  
+* Ritika Ramchandani <[rira3427@colorado.edu](rira3427@colorado.edu)>  
   * Development and integration of I2C driver into Linux Kernel
   * Application Code to use published MQTT message to control reading of the BME280 sensor.   
 
