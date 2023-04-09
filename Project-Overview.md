@@ -15,7 +15,7 @@ The motivation behind this project is to explore the use of embedded Linux syste
 
 ## Block Diagram
 
-![][https://github.com/ritikar97/final-project-ritikar97/blob/main/AESD_Hardware_Setup.png)
+![](https://github.com/cu-ecen-aeld/final-project-ritikar97/blob/main/doc/AESD_Hardware_Setup.png)
 
 
 # Target Build System
@@ -49,8 +49,8 @@ N/A
 # Source Code Organization
 
 * Buildroot Repository will be hosted [here][https://github.com/ritikar97/final-project-buildroot.git).
-* Application code Bluetooth will be hosted in a repository [here][https://github.com/hgajapathy/final-project-hgajapathy).  
-* Application code for BME280 driver will be hosted in a repository [here][https://github.com/ritikar97/final-project-ritikar97).
+* Application code Bluetooth will be hosted in a repository [here](https://github.com/cu-ecen-aeld/final-project-hgajapathy.git).  
+* Application code for BME280 driver will be hosted in a repository [here](https://github.com/cu-ecen-aeld/final-project-ritikar97.git).
 
 # Group Overview
 
