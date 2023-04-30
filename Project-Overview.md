@@ -48,7 +48,8 @@ N/A
 # Source Code Organization
 
 * Application code for Bluetooth along with its Buildroot recipe will be hosted in a repository [here](https://github.com/cu-ecen-aeld/final-project-hgajapathy.git).  
-* Application code for BME280 driver along with its Buildroot recipe will be hosted in a repository [here](https://github.com/cu-ecen-aeld/final-project-ritikar97.git).
+* Application code for BME280 driver will be hosted in a repository [here](https://github.com/cu-ecen-aeld/final-project-ritikar97.git).
+* Buildroot repo for the MQTT Client (subscriber) will be hosted [here](https://github.com/ritikar97/AESD_FinalProject_Buildroot).
 
 # Group Overview
 
