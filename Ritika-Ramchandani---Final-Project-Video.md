@@ -1,4 +1,14 @@
 # Overview
-This page discusses Ritika Ramchandani's contribution to the final project for AESD, done in collaboration with Harinarayanan Gajapathy. 
+This page discusses my contribution to the final project for AESD, done in collaboration with Harinarayanan Gajapathy. 
 
-## Video Outline
+## Video Outline  
+The video for the final project explains my individual contribution to the AESD final project. The progression of the video is as follows:
+* Overall Project Overview
+* Individual Responsibility
+* Hardware Setup
+* Software Implementation
+* Testing and Demonstration
+
+## Challenges
+
+## Lessons Learned
