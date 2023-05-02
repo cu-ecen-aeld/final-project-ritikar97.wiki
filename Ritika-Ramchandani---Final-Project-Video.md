@@ -10,5 +10,8 @@ The video for the final project explains my individual contribution to the AESD 
 * Testing and Demonstration
 
 ## Challenges
+* Calibration for reading from BME280 sensor in the driver - Tried with normal mode and standby time before forcing a read. 
+* Working with MQTT in C instead of Python - Figuring out packages and dependencies for Paho MQTT C. 
+
 
 ## Lessons Learned
