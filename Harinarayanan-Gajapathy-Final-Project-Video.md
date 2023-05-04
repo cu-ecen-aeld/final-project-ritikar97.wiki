@@ -9,6 +9,9 @@ The video for the final project explains my individual contribution to the AESD 
 * Software Implementation
 * Testing and Demonstration
 
+## Video Link
+The video that further explains my contribution to the project can be found [here](https://drive.google.com/file/d/1Wbqjoiux_J552CfXTUDx23bLxlh85mhN/view?usp=sharing).
+
 ## Challenges
 
 None
