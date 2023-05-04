@@ -15,3 +15,6 @@ The video for the final project explains my individual contribution to the AESD 
 
 
 ## Lessons Learned
+* Loading a Linux image on hardware and interfacing it with sensors. 
+* MQTT Protocol
+* Debugging issues with Buildroot
