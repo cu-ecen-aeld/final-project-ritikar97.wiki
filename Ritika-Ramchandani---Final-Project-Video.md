@@ -10,7 +10,7 @@ The video for the final project explains my individual contribution to the AESD 
 * Testing and Demonstration
 
 ## Video Link
-The video that further explains my contribution to the project can be found here.
+The video that further explains my contribution to the project can be found [here](https://drive.google.com/file/d/1-AKYM9G9MSHxbE98Jplh6mxwOx3BKaig/view?usp=sharing).
 
 ## Challenges
 * Calibration for reading from BME280 sensor in the driver - Tried with normal mode and standby time before forcing a read. 
