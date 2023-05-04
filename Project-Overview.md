@@ -77,3 +77,7 @@ This project is being done in a group of 2.
 [url-bme280]: https://www.sparkfun.com/products/13905
 [url-paho]: https://www.eclipse.org/paho/
 [url-schedule]: https://github.com/users/hgajapathy/projects/5
+
+# Student Video Demos
+* Ritika Ramchandani's demo Wiki page can be found [here](https://github.com/cu-ecen-aeld/final-project-ritikar97/wiki/Ritika-Ramchandani-Final-Project-Video).
+* Harinarayanan Gajapathy's demo Wiki page can be found [here](https://github.com/cu-ecen-aeld/final-project-ritikar97/wiki/Harinarayanan-Gajapathy-Final-Project-Video).
