@@ -23,20 +23,24 @@ This is done during module init using `i2c_get_adapter()`.
 
 3. Add the I2C Driver - To use the Linux I2C driver, instantiate the i2c_driver in the driver code. This driver is then added in our init function using `i2c_add_driver()` and is removed during cleanup using `i2c_del_driver()`. 
 
-Once you have added the driver, all communication can be performed by the functions provided as a part of this API. 
+Once you have added the driver, all communication can be performed by the functions provided as a part of this API. To perform I2C reads/writes, the following API calls can be used:
 
-  if (bme280_device.bme280_i2c_adapter != NULL)
-    {
-        i2c_put_adapter(bme280_device.bme280_i2c_adapter);
-    }
-    return result;
+* [i2c_smbus_read_byte()](https://elixir.bootlin.com/linux/latest/C/ident/i2c_smbus_read_byte)
+* [i2c_smbus_write_byte()](https://elixir.bootlin.com/linux/latest/C/ident/i2c_smbus_write_byte)
+* [i2c_smbus_read_byte_data()](https://elixir.bootlin.com/linux/latest/C/ident/i2c_smbus_read_byte_data)
+* [i2c_smbus_write_byte_data()](https://elixir.bootlin.com/linux/latest/C/ident/i2c_smbus_write_byte_data)
+* [i2c_smbus_read_word_data()](https://elixir.bootlin.com/linux/latest/C/ident/i2c_smbus_read_word_data)
+* [i2c_smbus_write_word_data()](https://elixir.bootlin.com/linux/latest/C/ident/i2c_smbus_write_word_data)
 
-}
+## Some Useful Things to Remember
+* Unregister the client device after use
+`i2c_unregister_device(bme280_device.bme280_i2c_client);`  
+* The `i2c_put_adapter()` function is used to release a reference to an I2C bus adapter that was obtained using `i2c_get_adapter()` or `i2c_add_adapter()`. It decrements the reference count of the adapter, and if the count reaches zero, it releases the adapter and associated resources. So, if you have obtained a reference to an I2C adapter, it is necessary to balance the reference count by calling `i2c_put_adapter()` when you no longer need the adapter.
+* `i2c_del_driver()` should be using while exiting the module.
+* The board address is **0x76** or **0x77** depending on whether **I2C0** or **I2C1** is used. This information is stored as a part of the structure called board_info mentioned above.
 
+# Buildroot Settings
 
-void bme280_cleanup_module(void)
-{
-    dev_t devno;
-
-    // Remove the I2C client from the I2C subsystem 
-    i2c_unregister_device(bme280_device.bme280_i2c_client);
+# References
+* It's always a good idea to refer to the I2C header file that's a part of the Linux repo, and it can be found here.
+* 
