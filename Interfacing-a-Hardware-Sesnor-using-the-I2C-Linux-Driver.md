@@ -33,8 +33,8 @@ Once you have added the driver, all communication can be performed by the functi
 * [i2c_smbus_write_word_data()](https://elixir.bootlin.com/linux/latest/C/ident/i2c_smbus_write_word_data)
 
 ## Some Useful Things to Remember
-* Unregister the client device after use
-`i2c_unregister_device(bme280_device.bme280_i2c_client);`  
+* Unregister the client device after using
+`i2c_unregister_device()`.    
 * The `i2c_put_adapter()` function is used to release a reference to an I2C bus adapter that was obtained using `i2c_get_adapter()` or `i2c_add_adapter()`. It decrements the reference count of the adapter, and if the count reaches zero, it releases the adapter and associated resources. So, if you have obtained a reference to an I2C adapter, it is necessary to balance the reference count by calling `i2c_put_adapter()` when you no longer need the adapter.
 * `i2c_del_driver()` should be using while exiting the module.
 * The board address is **0x76** or **0x77** depending on whether **I2C0** or **I2C1** is used. This information is stored as a part of the structure called board_info mentioned above.
