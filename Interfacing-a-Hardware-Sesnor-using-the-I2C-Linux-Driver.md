@@ -1,7 +1,7 @@
 # Objective  
 Welcome to the Wiki page that aims to guide you through the process of interfacing an I2C-based sensor with a Raspberry Pi 3B+/4B using the Linux I2C driver. By leveraging the capabilities of the I2C protocol and the existing Linux I2C driver, you can easily integrate a wide range of sensors into your Raspberry Pi projects. Learn how to establish communication between Raspberry Pi and I2C sensors as the host/master. Please note that this tutorial specifically covers writing drivers and does not address I2C slave functionality.
 
-The example code in this page is for BME280, but can easily be modified for any I2C-based sensor.
+The example code linked to this page is for BME280, but can easily be modified for any I2C-based sensor.
 
 # Driver Development  
 ## Necessary Data Structures
@@ -40,7 +40,9 @@ Once you have added the driver, all communication can be performed by the functi
 * The board address is **0x76** or **0x77** depending on whether **I2C0** or **I2C1** is used. This information is stored as a part of the structure called board_info mentioned above.
 
 # Buildroot Settings
+To add I2C to the kernel image, refer to [this](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c) page.
 
 # References
-* It's always a good idea to refer to the I2C header file that's a part of the Linux repo, and it can be found here.
-* 
+* It's always a good idea to refer to the I2C header file that's a part of the Linux repo, and it can be found [here](https://github.com/torvalds/linux/blob/master/include/linux/i2c.h).
+* [kernel.org](https://docs.kernel.org/i2c/writing-clients.html) 
+* My [code for BME280 driver](https://github.com/cu-ecen-aeld/final-project-ritikar97/blob/main/bme280-driver/main.c) for reference.
