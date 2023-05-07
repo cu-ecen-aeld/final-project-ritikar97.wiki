@@ -45,4 +45,4 @@ To add I2C to the kernel image, refer to [this](https://github.com/cu-ecen-aeld/
 # References
 * It's always a good idea to refer to the I2C header file that's a part of the Linux repo, and it can be found [here](https://github.com/torvalds/linux/blob/master/include/linux/i2c.h).
 * [kernel.org](https://docs.kernel.org/i2c/writing-clients.html) 
-* My [code for BME280 driver](https://github.com/cu-ecen-aeld/final-project-ritikar97/blob/main/bme280-driver/main.c) for reference.
+* [An example driver implementation for BME280 driver](https://github.com/cu-ecen-aeld/final-project-ritikar97/blob/main/bme280-driver/main.c) for reference.
