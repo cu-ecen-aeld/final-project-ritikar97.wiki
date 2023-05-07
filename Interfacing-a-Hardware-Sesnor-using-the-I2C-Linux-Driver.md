@@ -37,7 +37,7 @@ Once you have added the driver, all communication can be performed by the functi
 `i2c_unregister_device()`.    
 * The `i2c_put_adapter()` function is used to release a reference to an I2C bus adapter that was obtained using `i2c_get_adapter()` or `i2c_add_adapter()`. It decrements the reference count of the adapter, and if the count reaches zero, it releases the adapter and associated resources. So, if you have obtained a reference to an I2C adapter, it is necessary to balance the reference count by calling `i2c_put_adapter()` when you no longer need the adapter.
 * `i2c_del_driver()` should be using while exiting the module.
-* The board address is **0x76** or **0x77** depending on whether **I2C0** or **I2C1** is used. This information is stored as a part of the structure called board_info mentioned above.
+* The board address is **0x76** or **0x77** depending on whether **I2C0** or **I2C1** is used. This information is stored as a part of the structure called board_info mentioned above. (Reference: 
 
 # Buildroot Settings
 To add I2C to the kernel image, refer to [this](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c) page.
@@ -46,3 +46,4 @@ To add I2C to the kernel image, refer to [this](https://github.com/cu-ecen-aeld/
 * It's always a good idea to refer to the I2C header file that's a part of the Linux repo, and it can be found [here](https://github.com/torvalds/linux/blob/master/include/linux/i2c.h).
 * [kernel.org](https://docs.kernel.org/i2c/writing-clients.html) 
 * [An example driver implementation for BME280 driver](https://github.com/cu-ecen-aeld/final-project-ritikar97/blob/main/bme280-driver/main.c) for reference.
+* The makefile for the the driver can be found [here](https://github.com/cu-ecen-aeld/final-project-ritikar97/blob/main/bme280-driver/Makefile).
