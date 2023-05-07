@@ -37,7 +37,7 @@ Once you have added the driver, all communication can be performed by the functi
 `i2c_unregister_device()`.    
 * The `i2c_put_adapter()` function is used to release a reference to an I2C bus adapter that was obtained using `i2c_get_adapter()` or `i2c_add_adapter()`. It decrements the reference count of the adapter, and if the count reaches zero, it releases the adapter and associated resources. So, if you have obtained a reference to an I2C adapter, it is necessary to balance the reference count by calling `i2c_put_adapter()` when you no longer need the adapter.
 * `i2c_del_driver()` should be using while exiting the module.
-* The board address is **0x76** or **0x77** depending on whether **I2C0** or **I2C1** is used. This information is stored as a part of the structure called board_info mentioned above. (Reference: 
+* To figure out the I2C address for a particular device, you should refer to the documentation or datasheet provided by the manufacturer of that device. The datasheet typically contains information about the device's specifications, including the I2C address. For bme280, the board address is **0x76** or **0x77** depending on whether **I2C0** or **I2C1** is used. This information is stored as a part of the structure called board_info mentioned above. (Reference: Page 31 of the [BME280 datasheet](https://www.mouser.com/datasheet/2/783/BST-BME280-DS002-1509607.pdf))
 
 # Buildroot Settings
 To add I2C to the kernel image, refer to [this](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c) page.
